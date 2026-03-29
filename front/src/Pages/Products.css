@@ -1,0 +1,95 @@
+/* Products.css */
+
+/* Grid للمنتجات */
+.products-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+/* الكارد */
+.product-card {
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  padding: 10px;
+  text-align: center;
+  background-color: #fff;
+  box-shadow: 0 3px 6px rgba(0,0,0,0.1);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.product-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+}
+
+/* صورة المنتج */
+.product-card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 10px 10px 0 0;
+}
+
+/* اسم المنتج */
+.product-name {
+  margin: 10px 0 5px 0;
+  font-size: 1.1rem;
+  color: #333;
+}
+
+/* السعر */
+.product-price {
+  color: #2c3e50;
+  margin: 5px 0;
+  font-size: 1.2rem;
+  font-weight: bold;
+}
+
+/* الوصف */
+.product-description {
+  font-size: 0.9rem;
+  color: #555;
+  margin: 5px 0;
+  height: 40px;
+  overflow: hidden;
+}
+
+/* الفئة */
+.product-category {
+  color: #888;
+  margin: 5px 0;
+  font-size: 0.85rem;
+}
+
+/* Stock */
+.in-stock {
+  color: green;
+  font-weight: bold;
+}
+
+.out-of-stock {
+  color: red;
+  font-weight: bold;
+}
+
+/* الأزرار */
+.product-card button {
+  padding: 5px 10px;
+  border-radius: 5px;
+  font-size: 0.9rem;
+  transition: transform 0.2s;
+}
+
+.product-card button:hover {
+  transform: scale(1.05);
+}
+
+/* Responsive */
+@media (max-width: 576px) {
+  .product-card img {
+    height: 180px;
+  }
+}
